@@ -4,7 +4,7 @@
    Licenza del codice: MIT · Danilo D'Auria
    ========================================================================== */
 
-const VERSION = "ad-v1.0.1-1";
+const VERSION = "ad-v1.0.2-1";
 const SHELL = [
   "./",
   "index.html",
