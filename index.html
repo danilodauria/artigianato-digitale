@@ -1,1 +1,181 @@
-PLACEHOLDER_INDEX
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Artigianato Digitale · Accademia delle Botteghe</title>
+  <meta name="description" content="Otto botteghe da studiare con calma: legno, ferro, idraulica, elettrico, muratura, restauro, ceramica e laboratorio digitale. Schede di storia, presente e futuro, materiali, lavorazioni, sicurezza, ripasso, quiz e attestato. Anche offline, senza account.">
+  <meta name="author" content="Danilo D'Auria">
+  <meta name="theme-color" content="#1f4d3a">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Artigianato Digitale">
+  <meta property="og:description" content="Le mani conoscono il mestiere, la testa lo fa durare: otto percorsi di bottega con schede, ripasso, quiz e attestato finale.">
+  <meta property="og:site_name" content="Artigianato Digitale">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("artigianato-digitale:v1:theme");
+        if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="Artigianato Digitale, pagina iniziale">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img" focusable="false">
+            <path d="M10 40h28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M14 40V26c0-7 4.5-12 10-12s10 5 10 12v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 14V7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 7l7 3.5L24 14Z" fill="currentColor"/>
+            <circle cx="24" cy="33" r="2.6" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Artigianato</strong>
+          <em>Digitale</em>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigazione principale">
+        <button class="nav-cerca" id="cercaNav" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/></svg>
+          <span>Cerca in tutto il programma</span>
+        </button>
+        <a href="#/botteghe" data-nav="botteghe">Botteghe</a>
+        <a href="#/corsi" data-nav="corsi">Corsi e centri</a>
+        <a href="#/attestato" data-nav="attestato">Attestato</a>
+        <a href="#/licenze" data-nav="licenze">Licenze</a>
+        <a href="#/neura" data-nav="neura" class="nav-neura">
+          <span class="nav-dot" aria-hidden="true"></span>Neura
+        </a>
+        <div class="nav-more">
+          <button class="nav-more-btn" id="moreBtn" aria-expanded="false" aria-controls="moreMenu">Altro</button>
+          <div class="nav-more-menu" id="moreMenu" hidden>
+            <a href="#/botteghe" data-nav="botteghe">Ripasso e quiz per bottega</a>
+            <a href="#/licenze" data-nav="licenze">Licenze e fonti</a>
+            <a href="versioni.html">Versioni e novità</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cerca-btn" id="cercaBtn" type="button" aria-label="Cerca in tutto il programma" title="Cerca in tutto il programma (Ctrl+K)" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/></svg>
+          <span class="cerca-etichetta">Cerca</span>
+          <kbd class="cerca-tasto">Ctrl K</kbd>
+        </button>
+        <button class="icon-btn" id="voiceBtn" type="button" aria-pressed="false" aria-label="Leggi ad alta voce le risposte di Neura" title="Leggi ad alta voce le risposte di Neura">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.7a5 5 0 0 1 0 6.6"/><path d="M18.6 5.6a9 9 0 0 1 0 12.8"/></svg>
+        </button>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Cambia tema chiaro o scuro" title="Tema chiaro / scuro">
+          <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">
+          <span class="menu-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="menu-label">Menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="app" class="app">
+      <div class="wrap loading-shell" id="loadingShell">
+        <div class="loading-leaf" aria-hidden="true"></div>
+        <p>Sto preparando le botteghe…</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <p class="footer-title">Artigianato Digitale</p>
+        <p class="footer-sub">Le mani conoscono il mestiere, la testa lo fa durare.</p>
+        <p class="footer-badge"><span class="dot"></span> Gratuito · Senza account · Anche offline</p>
+      </div>
+      <div>
+        <h2 class="footer-h">Esplora</h2>
+        <ul class="footer-links">
+          <li><a href="#/botteghe">Le otto botteghe</a></li>
+          <li><a href="#/corsi">Corsi e centri anziani</a></li>
+          <li><a href="#/attestato">Il tuo attestato</a></li>
+          <li><a href="#/neura">Neura</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Il progetto</h2>
+        <ul class="footer-links">
+          <li><a href="#/licenze">Licenze e fonti</a></li>
+          <li><a href="#/licenze">Privacy e accessibilità</a></li>
+          <li><a href="versioni.html">Versioni e novità</a></li>
+          <li><a href="README.md">Come si usa</a></li>
+        </ul>
+      </div>
+      <div class="footer-note">
+        <h2 class="footer-h">Avvertenza</h2>
+        <p>I contenuti sono didattici e non sostituiscono norme vigenti, manuali dei produttori, formazione obbligatoria o il giudizio di un professionista abilitato. Per impianti, strutture e beni culturali servono qualifiche e autorizzazioni di legge.</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>Ideato e sviluppato da <strong>Danilo D'Auria</strong> · un progetto <strong>FeniceOS</strong></p>
+      <p>Codice <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT</a> · Contenuti <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="noopener">CC BY-SA 4.0</a> · v1.0.2</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="page-veil" id="pageVeil" hidden></div>
+
+  <noscript>
+    <div class="wrap" style="padding:2rem 1rem">
+      <h1>Artigianato Digitale</h1>
+      <p>Per usare le schede, il ripasso, i quiz e Neura serve JavaScript attivo. I contenuti restano comunque tuoi: puoi consultarli anche senza connessione dopo aver aperto il programma una volta.</p>
+    </div>
+  </noscript>
+
+  <div class="cerca-finestra" id="cercaModal" hidden>
+    <div class="cerca-box" role="dialog" aria-modal="true" aria-labelledby="cercaTitolo">
+      <div class="cerca-testa">
+        <h2 id="cercaTitolo">Cerca in tutto il programma</h2>
+        <button class="icon-btn" id="cercaChiudi" type="button" aria-label="Chiudi la ricerca" title="Chiudi (Esc)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="cerca-campo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4.3-4.3"/></svg>
+        <input id="cercaInput" type="search" placeholder="Bottega, scheda, materiale, lavorazione…" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="cercaEsiti" aria-autocomplete="list" aria-label="Cerca in tutto il programma">
+        <kbd class="cerca-tasto">Ctrl K</kbd>
+      </div>
+      <p class="cerca-aiuto" id="cercaAiuto">Scrivi per cercare in tutto il programma.</p>
+      <p class="cerca-avviso" id="cercaAvviso" hidden>Contenuti didattici: per interventi reali servono qualifica, norme aggiornate e, dove previsto, autorizzazioni.</p>
+      <div class="cerca-esiti" id="cercaEsiti" role="listbox" aria-label="Risultati della ricerca"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/data-botteghe.js"></script>
+  <script src="assets/js/data-botteghe-2.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/app-views.js"></script>
+  <script src="assets/js/app-quiz.js"></script>
+  <script src="assets/js/neura.js"></script>
+  <script src="assets/js/app-neura.js"></script>
+  <script src="assets/js/cerca.js"></script>
+  <script src="assets/js/app-voce.js"></script>
+  <script src="assets/js/app-status.js"></script>
+  <script src="assets/js/app-fascicolo.js"></script>
+  <script src="assets/js/app-init.js"></script>
+</body>
+</html>
