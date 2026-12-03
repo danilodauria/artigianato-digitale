@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Artigianato Digitale · fascicolo stampabile
+   Impaginazione A4 verticale: copertina, schede, ripasso lampo, quiz.
+   Licenza del codice: MIT · Danilo D'Auria
+   ========================================================================== */
+
+.fascicolo { max-width: 210mm; margin: 0 auto; }
+.fascicolo-azioni {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .7rem;
+  margin-bottom: 1.2rem;
+}
+.fascicolo-azioni .text-small { margin-left: auto; }
+
+.fascicolo-foglio {
+  background: #fffdf7; color: #241b13;
+  border: 1px solid var(--bordo-forte);
+  padding: 16mm 15mm;
+  margin: 0 auto 1rem;
+  box-shadow: var(--ombra-alta);
+  position: relative;
+}
+.fascicolo-foglio h1, .fascicolo-foglio h2, .fascicolo-foglio h3 { color: #241b13; }
+.fascicolo-foglio p { color: #4c3d2e; }
+
+.fascicolo-copertina {
+  min-height: 247mm;
+  display: flex; align-items: center; justify-content: center;
+  background:
+    radial-gradient(520px 260px at 50% 0%, #fff9ec, transparent 70%),
+    repeating-linear-gradient(45deg, rgba(176, 138, 78, .05) 0 2px, transparent 2px 7px),
+    #fffdf7;
+}
+.fascicolo-copertina-interno {
+  width: 100%; text-align: center;
+  border: 3px double #b08a4e; padding: clamp(24px, 6mm, 40px);
+}
+.fascicolo-marchio { width: 76px; height: 76px; margin: 0 auto 1rem; color: #1f4d3a; }
+.fascicolo-marchio svg { width: 100%; height: 100%; }
+.fascicolo-copertina .eyebrow { justify-content: center; color: #8a6a34; margin-bottom: .8rem; }
+.fascicolo-copertina h1 { font-size: clamp(2rem, 6vw, 2.8rem); margin-bottom: .3em; }
+.fascicolo-bottega { font-family: var(--serif); font-size: 1.45rem; color: #1f4d3a; margin-bottom: .2em; }
+.fascicolo-claim { font-size: 1rem; color: #4c3d2e; max-width: 44ch; margin: 0 auto 1.3rem; }
+.fascicolo-dati { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.2rem; padding: 0; margin: 0 0 1.4rem; }
+.fascicolo-dati li { font-size: .84rem; color: #4c3d2e; }
+.fascicolo-dati strong { display: block; font-family: var(--serif); font-size: 1.25rem; color: #241b13; line-height: 1.1; }
+.fascicolo-licenza { font-size: .72rem; color: #6b5a3d; margin: 0; }
+.fascicolo-nota-licenza { font-size: .72rem; color: #6b5a3d; margin-top: .5rem; }
+
+.fascicolo-testa,
+.fascicolo-piede {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  font-family: var(--mono); font-size: .62rem; letter-spacing: .1em;
+  text-transform: uppercase; color: #8a6a34;
+}
+.fascicolo-testa { border-bottom: 1px solid #d8c8ab; padding-bottom: .5rem; margin-bottom: 1.1rem; }
+.fascicolo-piede { border-top: 1px solid #d8c8ab; padding-top: .5rem; margin-top: 1.2rem; }
+
+.fascicolo-scheda h2 { font-size: 1.5rem; margin: .1em 0 .7em; }
+.fascicolo-tempi { display: grid; gap: .7rem; margin-bottom: 1rem; }
+.fascicolo-tempi > div { border-left: 2px solid #b08a4e; padding-left: .9rem; }
+.fascicolo-tempi h3,
+.fascicolo-ricordare h3,
+.fascicolo-intro h3 {
+  font-family: var(--sans); font-size: .68rem; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase; color: #8a6a34; margin: 0 0 .3rem;
+}
+.fascicolo-tempi p { margin: 0; font-size: .95rem; }
+.fascicolo-ricordare { background: #f2e7d4; border-radius: 6px; padding: .8rem 1rem; }
+.fascicolo-ricordare ul { margin: 0; padding-left: 1.1em; }
+.fascicolo-ricordare li { font-size: .9rem; color: #4c3d2e; margin-bottom: .2rem; }
+
+.fascicolo-intro { font-size: .95rem; color: #4c3d2e; max-width: 62ch; }
+.fascicolo-ripasso-voce,
+.fascicolo-quiz-voce { border-top: 1px solid #e2ddcd; padding: .75rem 0; }
+.fascicolo-ripasso-voce:first-of-type,
+.fascicolo-quiz-voce:first-of-type { border-top: 0; padding-top: 0; }
+.fascicolo-ripasso-voce h3,
+.fascicolo-quiz-voce h3 { font-size: 1.02rem; margin: 0 0 .35rem; }
+.fascicolo-ripasso-voce ul { margin: 0; padding-left: 1.1em; }
+.fascicolo-ripasso-voce li { font-size: .9rem; color: #4c3d2e; margin-bottom: .15rem; }
+
+.fascicolo-opzioni { list-style: none; padding: 0; margin: 0 0 .4rem; display: grid; gap: .25rem; }
+.fascicolo-opzioni li { font-size: .92rem; color: #4c3d2e; display: flex; gap: .4rem; align-items: baseline; }
+.fascicolo-opzioni .lettera { font-family: var(--mono); font-size: .76rem; color: #8a6a34; flex: none; }
+.fascicolo-opzioni .giusta { color: #1f4d3a; font-weight: 650; }
+.fascicolo-risposta { font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; color: #1f4d3a; }
+.fascicolo-spiegazione { font-size: .86rem; color: #6b5a3d; margin: 0; }
+.fascicolo-quiz-num {
+  display: inline-block; font-family: var(--mono); font-size: .72rem;
+  background: #f2e7d4; border-radius: 6px; padding: .12rem .4rem; margin-right: .4rem;
+}
+
+@media print {
+  @page { size: A4 portrait; margin: 14mm 14mm 16mm; }
+
+  html, body { background: #fff; }
+  body { font-size: 10.5pt; padding: 0; }
+  .site-header, .status-bar, .site-footer, .skip-link, .toast,
+  .no-print, .lume, .cerca-finestra,
+  .page-head, .crumbs, .level-tabs, .callout { display: none !important; }
+
+  .page { padding: 0; animation: none; }
+  .wrap { width: auto; margin: 0; }
+  .fascicolo { max-width: none; margin: 0; }
+
+  .fascicolo-foglio {
+    border: 0; box-shadow: none; margin: 0; padding: 0;
+    break-after: page;
+  }
+  .fascicolo-foglio:last-child { break-after: auto; }
+  .fascicolo-copertina { min-height: 0; background: none; display: block; }
+  .fascicolo-copertina-interno { border-color: #8a6a34; min-height: 245mm; display: flex; flex-direction: column; justify-content: center; }
+
+  .fascicolo-tempi, .fascicolo-ricordare,
+  .fascicolo-ripasso-voce, .fascicolo-quiz-voce { break-inside: avoid; }
+
+  .fascicolo-testa, .fascicolo-piede { color: #6b5a3d; }
+}

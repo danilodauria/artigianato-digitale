@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Versioni e novità · Artigianato Digitale</title>
+  <meta name="description" content="La storia delle versioni di Artigianato Digitale: cosa ha portato ogni aggiornamento, dalla prima pubblicazione e come arrivano le novità sul dispositivo.">
+  <meta name="author" content="Danilo D'Auria">
+  <meta name="theme-color" content="#1f4d3a">
+  <link rel="canonical" href="https://danilodauria.github.io/artigianato-digitale/versioni.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Versioni e novità · Artigianato Digitale">
+  <meta property="og:description" content="Che cosa ha portato ogni versione, e come arrivano gli aggiornamenti.">
+  <meta property="og:url" content="https://danilodauria.github.io/artigianato-digitale/versioni.html">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("artigianato-digitale:v1:theme");
+        if (t !== "dark" && t !== "light") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Artigianato Digitale, pagina iniziale">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img" focusable="false">
+            <path d="M10 40h28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M14 40V26c0-7 4.5-12 10-12s10 5 10 12v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 14V7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M24 7l7 3.5L24 14Z" fill="currentColor"/>
+            <circle cx="24" cy="33" r="2.6" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text"><strong>Artigianato</strong><em>Digitale</em></span>
+      </a>
+      <a class="btn btn-secondary btn-small" href="index.html">Torna al programma</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Percorso"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Versioni e novità</span></nav>
+        <div class="page-head">
+          <p class="eyebrow">Storia del progetto</p>
+          <h1>Versioni e novità</h1>
+          <p class="lead">Che cosa ha portato ogni versione e come arrivano gli aggiornamenti: il programma si aggiorna da solo quando il sito pubblica una nuova versione.</p>
+        </div>
+
+        <section class="section">
+          <article class="plant-card" style="max-width:760px">
+            <div class="plant-card-body">
+              <p class="eyebrow">Versione attuale</p>
+              <h2>1.0.1 <span class="tag">fascicolo stampabile</span></h2>
+              <p>Ogni bottega guadagna il suo <strong>fascicolo stampabile</strong>: copertina, tutte le schede, ripasso lampo e quiz con soluzioni, impaginato per la stampa A4 verticale. Si apre dalla scheda del corso con «Stampa il fascicolo» e si salva in PDF dalla finestra di stampa.</p>
+              <p class="text-small muted mb-0">Licenze: codice MIT · contenuti CC BY-SA 4.0 · autore Danilo D'Auria.</p>
+            </div>
+          </article>
+          <article class="plant-card" style="max-width:760px;margin-top:1rem">
+            <div class="plant-card-body">
+              <p class="eyebrow">Versione precedente</p>
+              <h2>1.0.0 <span class="tag">prima pubblicazione</span></h2>
+              <p>Le otto botteghe complete: 40 schede di storia, presente e futuro; materiali, lavorazioni, antichità e restauro, artigianato digitale e sicurezza; ripasso con carte giratevoli; 48 domande di quiz con spiegazioni e punteggio migliore; attestato finale con codice di verifica; quattro format di corso per scuole e centri anziani.</p>
+              <p>In questa versione arrivano anche la struttura della famiglia (stato, ricerca e Neura locale), la lettura ad alta voce con volume, la luminosità, la barra di stato con la connessione e il tema chiaro/scuro.</p>
+              <p class="text-small muted mb-0">Licenze: codice MIT · contenuti CC BY-SA 4.0 · autore Danilo D'Auria.</p>
+            </div>
+          </article>
+        </section>
+
+        <section class="section">
+          <h2>Come arrivano gli aggiornamenti</h2>
+          <div class="prose">
+            <ul>
+              <li><strong>Come app installata</strong>: il service worker scarica la nuova versione e la applica alla riapertura successiva.</li>
+              <li><strong>Nel browser</strong>: la pagina si aggiorna quando il sito pubblica una nuova versione; se sembra ferma, ricarica con Ctrl+F5.</li>
+              <li><strong>Da disco</strong>: apri di nuovo `index.html`; il programma funziona anche senza connessione.</li>
+            </ul>
+            <p>Progressi, nome e attestati restano sul dispositivo: un aggiornamento non li cancella. Se qualcosa non torna, svuota la cache del sito e riapri il programma.</p>
+          </div>
+        </section>
+
+        <p><a class="btn btn-primary" href="index.html">Apri Artigianato Digitale</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-bottom">
+      <p>Ideato e sviluppato da <strong>Danilo D'Auria</strong> · un progetto <strong>FeniceOS</strong></p>
+      <p>Codice <a href="https://opensource.org/license/mit" target="_blank" rel="noopener">MIT</a> · Contenuti <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.it" target="_blank" rel="noopener">CC BY-SA 4.0</a> · v1.0.1</p>
+    </div>
+  </footer>
+</body>
+</html>
